@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "226756897345",
+    "project_id": "flutterxfirebase-6436e",
+    "storage_bucket": "flutterxfirebase-6436e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:226756897345:android:c2e148161d412fb232b4c0",
+        "android_client_info": {
+          "package_name": "com.example.flutterxfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKaRJyon5AZyFkjyCW_bsqFPkzY4iJZCM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
